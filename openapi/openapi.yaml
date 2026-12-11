@@ -64,131 +64,131 @@ tags:
 
 paths:
   # auth
-  /auth/google:
+  /v1/auth/google:
     $ref: "./paths/auth.yaml#/auth_google"
-  /auth/refresh:
+  /v1/auth/refresh:
     $ref: "./paths/auth.yaml#/auth_refresh"
-  /auth/signout:
+  /v1/auth/signout:
     $ref: "./paths/auth.yaml#/auth_signout"
-  /auth/me:
+  /v1/auth/me:
     $ref: "./paths/auth.yaml#/auth_me"
 
   # users
-  /users/me/shipping-address:
+  /v1/users/me/shipping-address:
     $ref: "./paths/users.yaml#/users_me_shipping-address"
 
   # events
-  /events:
+  /v1/events:
     $ref: "./paths/events.yaml#/events"
-  /events/{eventId}:
+  /v1/events/{eventId}:
     $ref: "./paths/events.yaml#/events_eventId"
-  /events/{eventId}/start:
+  /v1/events/{eventId}/start:
     $ref: "./paths/events.yaml#/events_eventId_start"
-  /events/{eventId}/end:
+  /v1/events/{eventId}/end:
     $ref: "./paths/events.yaml#/events_eventId_end"
-  /events/{eventId}/dashboard:
+  /v1/events/{eventId}/dashboard:
     $ref: "./paths/events.yaml#/events_eventId_dashboard"
 
   # floors
-  /events/{eventId}/floors:
+  /v1/events/{eventId}/floors:
     $ref: "./paths/floors.yaml#/events_eventId_floors"
-  /events/{eventId}/floors/order:
+  /v1/events/{eventId}/floors/order:
     $ref: "./paths/floors.yaml#/events_eventId_floors_order"
-  /floors/{floorId}:
+  /v1/floors/{floorId}:
     $ref: "./paths/floors.yaml#/floors_floorId"
-  /floors/{floorId}/congestion-thresholds:
+  /v1/floors/{floorId}/congestion-thresholds:
     $ref: "./paths/floors.yaml#/floors_floorId_congestion-thresholds"
-  /floors/{floorId}/count:
+  /v1/floors/{floorId}/count:
     $ref: "./paths/floors.yaml#/floors_floorId_count"
-  /floors/{floorId}/staff-count:
+  /v1/floors/{floorId}/staff-count:
     $ref: "./paths/floors.yaml#/floors_floorId_staff-count"
 
   # members
-  /events/{eventId}/members:
+  /v1/events/{eventId}/members:
     $ref: "./paths/members.yaml#/events_eventId_members"
-  /events/{eventId}/members/{userId}:
+  /v1/events/{eventId}/members/{userId}:
     $ref: "./paths/members.yaml#/events_eventId_members_userId"
-  /events/{eventId}/invitations:
+  /v1/events/{eventId}/invitations:
     $ref: "./paths/members.yaml#/events_eventId_invitations"
-  /invitations/accept:
+  /v1/invitations/accept:
     $ref: "./paths/members.yaml#/invitations_accept"
 
   # visitor page
-  /events/{eventId}/visitor-page:
+  /v1/events/{eventId}/visitor-page:
     $ref: "./paths/visitor-page.yaml#/events_eventId_visitor-page"
-  /events/{eventId}/visitor-page/images:
+  /v1/events/{eventId}/visitor-page/images:
     $ref: "./paths/visitor-page.yaml#/events_eventId_visitor-page_images"
 
   # devices（主催者側）
-  /devices:
+  /v1/devices:
     $ref: "./paths/devices.yaml#/devices"
-  /devices/{deviceId}:
+  /v1/devices/{deviceId}:
     $ref: "./paths/devices.yaml#/devices_deviceId"
-  /devices/{deviceId}/lines:
+  /v1/devices/{deviceId}/lines:
     $ref: "./paths/devices.yaml#/devices_deviceId_lines"
-  /devices/{deviceId}/camera-settings:
+  /v1/devices/{deviceId}/camera-settings:
     $ref: "./paths/devices.yaml#/devices_deviceId_camera-settings"
-  /devices/{deviceId}/recognize:
+  /v1/devices/{deviceId}/recognize:
     $ref: "./paths/devices.yaml#/devices_deviceId_recognize"
-  /devices/{deviceId}/frame.jpg:
+  /v1/devices/{deviceId}/frame.jpg:
     $ref: "./paths/devices.yaml#/devices_deviceId_frame.jpg"
 
   # camera（スマホ側）
-  /camera/devices:
+  /v1/camera/devices:
     $ref: "./paths/camera.yaml#/camera_devices"
-  /camera/devices/{deviceId}:
+  /v1/camera/devices/{deviceId}:
     $ref: "./paths/camera.yaml#/camera_devices_deviceId"
-  /camera/devices/{deviceId}/result:
+  /v1/camera/devices/{deviceId}/result:
     $ref: "./paths/camera.yaml#/camera_devices_deviceId_result"
 
   # crossings（通過の履歴）
-  /events/{eventId}/crossings:
+  /v1/events/{eventId}/crossings:
     $ref: "./paths/crossings.yaml#/events_eventId_crossings"
-  /floors/{floorId}/crossings:
+  /v1/floors/{floorId}/crossings:
     $ref: "./paths/crossings.yaml#/floors_floorId_crossings"
-  /devices/{deviceId}/crossings:
+  /v1/devices/{deviceId}/crossings:
     $ref: "./paths/crossings.yaml#/devices_deviceId_crossings"
 
   # staff
-  /events/{eventId}/staff:
+  /v1/events/{eventId}/staff:
     $ref: "./paths/staff.yaml#/events_eventId_staff"
-  /staff/me:
+  /v1/staff/me:
     $ref: "./paths/staff.yaml#/staff_me"
-  /floors/{floorId}/staff/enter:
+  /v1/floors/{floorId}/staff/enter:
     $ref: "./paths/staff.yaml#/floors_floorId_staff_enter"
-  /floors/{floorId}/staff/exit:
+  /v1/floors/{floorId}/staff/exit:
     $ref: "./paths/staff.yaml#/floors_floorId_staff_exit"
 
   # public（来場者）
-  /public/events/{eventId}:
+  /v1/public/events/{eventId}:
     $ref: "./paths/public.yaml#/public_events_eventId"
 
   # rentals
-  /rentals/catalog:
+  /v1/rentals/catalog:
     $ref: "./paths/rentals.yaml#/rentals_catalog"
-  /rentals:
+  /v1/rentals:
     $ref: "./paths/rentals.yaml#/rentals"
-  /rentals/{rentalId}/return:
+  /v1/rentals/{rentalId}/return:
     $ref: "./paths/rentals.yaml#/rentals_rentalId_return"
 
   # realtime（WebSocket）
-  /ws/devices/{deviceId}:
+  /v1/ws/devices/{deviceId}:
     $ref: "./paths/realtime.yaml#/ws_devices_deviceId"
-  /ws/devices/{deviceId}/live:
+  /v1/ws/devices/{deviceId}/live:
     $ref: "./paths/realtime.yaml#/ws_devices_deviceId_live"
-  /ws/events/{eventId}:
+  /v1/ws/events/{eventId}:
     $ref: "./paths/realtime.yaml#/ws_events_eventId"
-  /ws/public/events/{eventId}:
+  /v1/ws/public/events/{eventId}:
     $ref: "./paths/realtime.yaml#/ws_public_events_eventId"
 
   # system
-  /health:
+  /v1/health:
     $ref: "./paths/system.yaml#/health"
-  /ready:
+  /v1/ready:
     $ref: "./paths/system.yaml#/ready"
-  /webhooks/payment:
+  /v1/webhooks/payment:
     $ref: "./paths/system.yaml#/webhooks_payment"
-  /system/status:
+  /v1/system/status:
     $ref: "./paths/system.yaml#/system_status"
 
 components:
